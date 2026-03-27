@@ -1,0 +1,35 @@
+{
+  "name": "sec-edgar-insider-api",
+  "version": "1.0.0",
+  "description": "Real-time SEC EDGAR insider trading alerts with Python/Node.js SDKs. Track stock purchases, sales, and option exercises by corporate officers and 10% owners.",
+  "main": "index.js",
+  "keywords": [
+    "sec",
+    "edgar",
+    "insider-trading",
+    "stock",
+    "form-4",
+    "trading-signals"
+  ],
+  "author": "lulzasaur9192",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lulzasaur9192/sec-edgar-insider-api"
+  },
+  "bugs": {
+    "url": "https://github.com/lulzasaur9192/sec-edgar-insider-api/issues"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "scripts": {
+    "test": "jest"
+  }
+}
